@@ -1,0 +1,8 @@
+{
+  "name": "Peer Study — Find Your Study Partner",
+  "description": "Learn together. Grow together. A peer-to-peer academic study group finder that matches college students based on complementary teaching strengths and learning needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
